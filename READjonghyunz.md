@@ -26,4 +26,4 @@
 
 ## 📫 <span style="color:#6A0572;">연락처</span>
 - GitHub: [<span style="color:#3182CE;">내 깃허브 링크</span>](https://github.com/yourusername)
-- 이메일: <span style="color:#FF6B6B;">your.email@example.com</span>
+- 이메일: <span style="color:#FF6B6B;">jzxx00@snu.ac.kr</span>
